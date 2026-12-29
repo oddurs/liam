@@ -10,4 +10,4 @@ authors.workspace = true
 publish = false
 
 [dependencies]
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
